@@ -160,6 +160,11 @@ fn main() {
 
 ---
 
+## Credits & Contributors
+
+- **[@Xanderca](https://github.com/Xanderca)** — Original reference concept ([External-RPM-WPM-for-Bluestacks-5-Android-Emulator](https://github.com/Xanderca/External-RPM-WPM-for-Bluestacks-5-Android-Emulator))
+- **[@MrSmarty0](https://github.com/MrSmarty0)** — Pure Rust port, GVA→GPA→HVA bridge & release packaging
+
 ## Disclaimer
 
 Provided for systems engineering, emulator memory-bridge research, and interoperability testing on your own local environment.

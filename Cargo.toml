@@ -3,6 +3,7 @@ name = "bluestacks-rpm-wpm"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
+authors = ["MrSmarty0", "Xanderca"]
 description = "External Read/Write Process Memory (RPM/WPM) bridge for BlueStacks 5 Android Emulator in pure Rust"
 repository = "https://github.com/MrSmarty0/External-RPM-WPM-for-Bluestacks-5-Android-Emulator-Rust"
 keywords = ["bluestacks", "emulator", "memory", "windows", "rust"]
